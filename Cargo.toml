@@ -1,0 +1,21 @@
+[package]
+name = "rive"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+lazy_static = "1.5.0"
+rand = { version = "0.8.4", features = ["small_rng"] }
+bitflags = "2.9.4"
+strum = { version = "0.27", features = ["derive"] }
+strum_macros = "0.27.2"
+memchr = "2.7.6"
+chrono = "0.4.42"
+index_vec = "0.1.4"
+indexmap = "2.11.4"
+rustc-hash = "2.1.1"
+num = "0.4"
+num-derive = "0.4"
+num-traits = "0.2.19"
+derive-where = "1.6.0"
+scoped-tls = "1.0.1"
